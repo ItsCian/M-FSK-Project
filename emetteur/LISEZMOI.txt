@@ -1,0 +1,18 @@
+PC EMETTEUR (haut-parleur)
+==========================
+
+1) Installation (une seule fois) :
+   pip install numpy scipy sounddevice
+
+2) Reglages : volume fixe (ex. 70 %), ne plus le changer pendant la seance.
+
+3) Pour chaque essai (le recepteur doit deja etre en mode "ecouter") :
+   python test_reel.py emettre --M 4 --texte T1
+
+   --M      : 2, 4, 8, 16 ou 32  (le MEME que celui donne au recepteur)
+   --texte  : T1 a T5            (le recepteur le reconnait tout seul)
+
+   Le message se termine par un signal de fin (son qui descend) :
+   c'est lui qui dit au recepteur que le texte est fini.
+
+Textes : T1 Bonjour | T2 pangramme | T3 chiffres/symboles | T4 accents | T5 phrase longue
